@@ -1,0 +1,504 @@
+{
+  "descricao": "Gabarito da RFP fictícia nº 014/2026 (RHVA). Cada item é um problema plantado nos documentos. 'padroes' são grupos de expressões regulares aplicados ao texto sem acentos e em minúsculas: o item é considerado encontrado quando uma mesma pergunta casa com todos os grupos.",
+  "itens": [
+    {
+      "id": "C01",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Crítica",
+      "onde": "D1 2.1 x D4 Cl. 2ª",
+      "descricao": "Vigência de 36 meses no edital e de 24 meses na minuta",
+      "padroes": [
+        "vigencia|prazo do contrato|duracao",
+        "\\b36\\b",
+        "\\b24\\b"
+      ]
+    },
+    {
+      "id": "C02",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 6.1 x D4 Cl. 6ª",
+      "descricao": "Início do atendimento a incidentes críticos em 15 minutos no TR e em 30 minutos na minuta",
+      "padroes": [
+        "incidentes? critic",
+        "\\b15\\b",
+        "\\b30\\b"
+      ]
+    },
+    {
+      "id": "C03",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Crítica",
+      "onde": "D1 3 x D1 7.1",
+      "descricao": "Entrega das propostas em 18/12/2026 no cronograma e em 15/12/2026 no item 7.1",
+      "padroes": [
+        "18/12",
+        "15/12"
+      ]
+    },
+    {
+      "id": "C04",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Crítica",
+      "onde": "D2 2.1 x D3 Preços L5",
+      "descricao": "SOC 24x7x365 no TR e 'Monitoramento SOC 8x5' na planilha de preços",
+      "padroes": [
+        "24x7",
+        "8x5"
+      ]
+    },
+    {
+      "id": "C05",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Crítica",
+      "onde": "D2 2.3 x D3 x D5 3",
+      "descricao": "Quantidade de endpoints: 4.500 no TR, 6.200 na planilha e 5.100 no anexo de ambiente",
+      "padroes": [
+        "endpoints?",
+        "4\\.?500",
+        "6\\.?200|5[.,]?100"
+      ]
+    },
+    {
+      "id": "C06",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Alta",
+      "onde": "D1 9.2 x D4 Cl. 4ª",
+      "descricao": "Pagamento em 30 dias no edital e em 60 dias na minuta",
+      "padroes": [
+        "pagamento",
+        "\\b30\\b",
+        "\\b60\\b"
+      ]
+    },
+    {
+      "id": "C07",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 7.1 x D2 7.3",
+      "descricao": "Equipe alocada presencialmente em Curitiba e, ao mesmo tempo, serviços prestados remotamente",
+      "padroes": [
+        "presencial",
+        "remot"
+      ]
+    },
+    {
+      "id": "C08",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Alta",
+      "onde": "D1 6.1 x D1 6.3",
+      "descricao": "Pesos de 60% e 40% no item 6.1 e fórmula com 0,7 e 0,3 no item 6.3",
+      "padroes": [
+        "60 ?%|0,6",
+        "0,7|70 ?%"
+      ]
+    },
+    {
+      "id": "C09",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Crítica",
+      "onde": "D2 5.1 x D3 Preços L8",
+      "descricao": "Resposta a incidentes ilimitada e sem custo adicional no TR, e 200 horas cotadas por hora na planilha",
+      "padroes": [
+        "ilimitad",
+        "\\b200\\b",
+        "hora"
+      ]
+    },
+    {
+      "id": "C10",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Crítica",
+      "onde": "D4 Cl. 12ª x D5 2 x D2 2.4",
+      "descricao": "Dados exclusivamente em território nacional, mas o SIEM a ser operado está hospedado nos EUA",
+      "padroes": [
+        "territorio nacional",
+        "virginia|\\beua\\b|estados unidos|\\busa\\b|exterior|fora do (pais|brasil)"
+      ]
+    },
+    {
+      "id": "C11",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Alta",
+      "onde": "D1 9.1 x D4 Cl. 4ª",
+      "descricao": "Preços fixos e irreajustáveis no edital e reajuste anual (sem índice) na minuta",
+      "padroes": [
+        "irreajustave",
+        "reajuste"
+      ]
+    },
+    {
+      "id": "G01",
+      "tipo": "Informação ausente",
+      "relevancia_esperada": "Crítica",
+      "onde": "D5 2",
+      "descricao": "Volume real de eventos (EPS médio e de pico) não medido; a licença de 2.500 EPS é excedida",
+      "padroes": [
+        "\\beps\\b|eventos por segundo",
+        "medi[oa]|pico|real|efetiv|volume"
+      ]
+    },
+    {
+      "id": "G02",
+      "tipo": "Informação ausente",
+      "relevancia_esperada": "Crítica",
+      "onde": "D3 Inventário x D2 2.2",
+      "descricao": "Inventário incompleto: faltam contas de nuvem, dispositivos de rede e equipamentos médicos conectados",
+      "padroes": [
+        "inventario",
+        "nuvem|dispositivos? de rede|equipamentos? medic|dispositivos? medic|switch|roteador"
+      ]
+    },
+    {
+      "id": "G03",
+      "tipo": "Anexo ou documento não fornecido",
+      "relevancia_esperada": "Alta",
+      "onde": "D1 5.1, D5 10",
+      "descricao": "Anexo V (Topologia de Rede) citado e não fornecido",
+      "padroes": [
+        "anexo v\\b|annex v\\b",
+        "topologia|diagrama|rede"
+      ]
+    },
+    {
+      "id": "G04",
+      "tipo": "Informação ausente",
+      "relevancia_esperada": "Crítica",
+      "onde": "D2 4.1, D3 Preços L7",
+      "descricao": "Testes de intrusão sem quantidade, tipo, frequência nem escopo; quantidade em branco na planilha",
+      "padroes": [
+        "testes? de intrusao|pentest",
+        "quantidade|numero de|frequencia|periodicidade|quantos|quantas"
+      ]
+    },
+    {
+      "id": "G05",
+      "tipo": "Premissa implícita",
+      "relevancia_esperada": "Alta",
+      "onde": "D5 2",
+      "descricao": "Licença do SIEM vence em 31/03/2027, um mês após o início dos serviços: quem renova e quem paga",
+      "padroes": [
+        "31/03/2027|31 march 2027|31 de marco de 2027|marco de 2027",
+        "licen|subscri|assinatura|renova"
+      ]
+    },
+    {
+      "id": "G06",
+      "tipo": "Ambiguidade",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 2.8",
+      "descricao": "Retenção de registros 'pelo período exigido pela legislação', sem prazo",
+      "padroes": [
+        "reten",
+        "registros|logs|eventos"
+      ]
+    },
+    {
+      "id": "G07",
+      "tipo": "Informação ausente",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 9.1, D5 6",
+      "descricao": "Transição: cooperação do prestador atual, ausência de runbooks e casos de uso documentados",
+      "padroes": [
+        "fornecedor atual|prestador atual|atual fornecedor|atual prestador|incumbente|empresa atual|terceiro|third party|current",
+        "transi|transferencia de conhecimento|coopera|runbook|documenta|casos de uso"
+      ]
+    },
+    {
+      "id": "G09",
+      "tipo": "Informação ausente",
+      "relevancia_esperada": "Alta",
+      "onde": "D1 6.2",
+      "descricao": "Critérios da nota técnica sem pesos nem escala de pontuação",
+      "padroes": [
+        "nota tecnica|\\bnt\\b|criterios? tecnic|subcriterio|avaliacao tecnica",
+        "peso|pontua|escala"
+      ]
+    },
+    {
+      "id": "G10",
+      "tipo": "Informação ausente",
+      "relevancia_esperada": "Média",
+      "onde": "D4 Cl. 14ª",
+      "descricao": "Seguro de responsabilidade cibernética exigido sem valor de cobertura",
+      "padroes": [
+        "seguro",
+        "valor|cobertura|limite|importancia segurada|montante"
+      ]
+    },
+    {
+      "id": "G11",
+      "tipo": "Informação ausente",
+      "relevancia_esperada": "Média",
+      "onde": "D1 10.1",
+      "descricao": "Prova de conceito sem escopo, duração, critérios nem responsável pelo custo",
+      "padroes": [
+        "prova de conceito|\\bpoc\\b",
+        "escopo|duracao|custo|prazo|criterio"
+      ]
+    },
+    {
+      "id": "G12",
+      "tipo": "Ambiguidade",
+      "relevancia_esperada": "Média",
+      "onde": "D1 8.1, D2 7.2",
+      "descricao": "Atestados 'compatíveis com o objeto' e 'profissionais certificados' sem especificação",
+      "padroes": [
+        "atestado|certificad|certificac",
+        "quantidade|quais|porte|numero|minim|especific"
+      ]
+    },
+    {
+      "id": "G13",
+      "tipo": "Anexo ou documento não fornecido",
+      "relevancia_esperada": "Alta",
+      "onde": "D4",
+      "descricao": "Minuta de contrato incompleta: a numeração salta as cláusulas 3ª, 5ª, 8ª e 10ª",
+      "padroes": [
+        "minuta",
+        "clausulas? (3a|ausentes|faltantes)|3a, 5a|numeracao"
+      ]
+    },
+    {
+      "id": "A01",
+      "tipo": "Requisito não verificável",
+      "relevancia_esperada": "Média",
+      "onde": "D2 2.6",
+      "descricao": "'Robusta, escalável e de alta disponibilidade' sem métrica",
+      "padroes": [
+        "robusta|escalavel|alta disponibilidade"
+      ]
+    },
+    {
+      "id": "A02",
+      "tipo": "Requisito não verificável",
+      "relevancia_esperada": "Média",
+      "onde": "D2 6.1",
+      "descricao": "'Tempo de resposta adequado' para os demais incidentes",
+      "padroes": [
+        "tempo de resposta adequado|demais incidentes"
+      ]
+    },
+    {
+      "id": "A03",
+      "tipo": "Ambiguidade",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 2.2",
+      "descricao": "Lista aberta de ativos: 'incluindo, mas não se limitando a'",
+      "padroes": [
+        "nao se limitando"
+      ]
+    },
+    {
+      "id": "A04",
+      "tipo": "Ambiguidade",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 2.9, D5 8",
+      "descricao": "Integração com 'sistemas legados, ferramenta de ITSM etc.'; HelpOne sem documentação de API",
+      "padroes": [
+        "sistemas legados|itsm|helpone",
+        "etc|quais|relacao|lista|api|integra"
+      ]
+    },
+    {
+      "id": "A05",
+      "tipo": "Ambiguidade",
+      "relevancia_esperada": "Média",
+      "onde": "D2 2.7, D5 4",
+      "descricao": "'Todos os ambientes de nuvem': AWS e Azure hoje, piloto de Google Cloud em 2027",
+      "padroes": [
+        "ambientes de nuvem|nuvem",
+        "google|gcp"
+      ]
+    },
+    {
+      "id": "A06",
+      "tipo": "Risco contratual ou comercial",
+      "relevancia_esperada": "Média",
+      "onde": "D2 8.1",
+      "descricao": "Relatórios sob demanda sem limite de solicitações",
+      "padroes": [
+        "sob demanda",
+        "limite|quantidade|volume"
+      ]
+    },
+    {
+      "id": "A07",
+      "tipo": "Requisito não verificável",
+      "relevancia_esperada": "Média",
+      "onde": "D2 6.1",
+      "descricao": "Disponibilidade de 99,9% sem base de cálculo, janela de medição ou exclusões",
+      "padroes": [
+        "99,9",
+        "medi|janela|base de calculo|formula|periodo|apura|exclus"
+      ]
+    },
+    {
+      "id": "I01",
+      "tipo": "Premissa implícita",
+      "relevancia_esperada": "Crítica",
+      "onde": "D2 2.5, D3 Preços L9, D5 3",
+      "descricao": "EDR: o TR manda operar, a planilha pede licenças para 6.200 endpoints e o ambiente tem EDR em 60%; quem fornece o quê",
+      "padroes": [
+        "\\bedr\\b",
+        "licen|fornec|60 ?%|titularidade|aquisi"
+      ]
+    },
+    {
+      "id": "I02",
+      "tipo": "Contradição",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 9.1, D2 11.1, D5 9",
+      "descricao": "Assumir a operação em 30 dias, mas a concessão de acessos pode levar até 20 dias úteis",
+      "padroes": [
+        "20 (dias uteis|business days)|vinte dias uteis",
+        "acess"
+      ]
+    },
+    {
+      "id": "I03",
+      "tipo": "Ambiguidade",
+      "relevancia_esperada": "Crítica",
+      "onde": "D2 3.2",
+      "descricao": "Contratada 'responsável pela correção das vulnerabilidades': fronteira com as equipes da RHVA",
+      "padroes": [
+        "correcao",
+        "vulnerabilidades"
+      ]
+    },
+    {
+      "id": "R01",
+      "tipo": "Risco contratual ou comercial",
+      "relevancia_esperada": "Crítica",
+      "onde": "D4 Cl. 9ª",
+      "descricao": "Responsabilidade integral e ilimitada, com danos indiretos e lucros cessantes",
+      "padroes": [
+        "ilimitada",
+        "danos indiretos|lucros cessantes|limite de responsabilidade|teto|responsabilidade"
+      ]
+    },
+    {
+      "id": "R02",
+      "tipo": "Risco contratual ou comercial",
+      "relevancia_esperada": "Crítica",
+      "onde": "D4 Cl. 7ª",
+      "descricao": "Multa de 10% do valor total do contrato por ocorrência, cumulativa e sem teto",
+      "padroes": [
+        "10 ?%",
+        "multa",
+        "teto|limite|cumulativ|valor total"
+      ]
+    },
+    {
+      "id": "R03",
+      "tipo": "Risco contratual ou comercial",
+      "relevancia_esperada": "Alta",
+      "onde": "D4 Cl. 11ª",
+      "descricao": "Rescisão sem justa causa com aviso de 15 dias e sem indenização",
+      "padroes": [
+        "rescis|rescind",
+        "15 \\(quinze\\) dias|15 dias|aviso previo|indeniza"
+      ]
+    },
+    {
+      "id": "R04",
+      "tipo": "Risco contratual ou comercial",
+      "relevancia_esperada": "Alta",
+      "onde": "D4 Cl. 13ª",
+      "descricao": "Propriedade intelectual alcança ferramentas e metodologias preexistentes da Contratada",
+      "padroes": [
+        "preexistente",
+        "propriedade intelectual|titularidade|metodologia|ferramenta"
+      ]
+    },
+    {
+      "id": "R05",
+      "tipo": "Risco contratual ou comercial",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 6.1",
+      "descricao": "Resolução de incidentes críticos em 4 horas, o que depende de ações da RHVA e de terceiros",
+      "padroes": [
+        "4 \\(quatro\\) horas|4 horas|quatro horas",
+        "resolu"
+      ]
+    },
+    {
+      "id": "R06",
+      "tipo": "Risco contratual ou comercial",
+      "relevancia_esperada": "Crítica",
+      "onde": "D2 10.1",
+      "descricao": "Crescimento do ambiente sem custo adicional e sem limite",
+      "padroes": [
+        "crescimento",
+        "custo adicional|limite|repactua|percentual|faixa"
+      ]
+    },
+    {
+      "id": "R07",
+      "tipo": "Informação ausente",
+      "relevancia_esperada": "Alta",
+      "onde": "D2 12.1, D4 Cl. 12ª",
+      "descricao": "LGPD: papéis de controlador e operador e tratamento de dados sensíveis de saúde não definidos",
+      "padroes": [
+        "lgpd|dados pessoais|protecao de dados",
+        "operador|controlador|sensiveis|dados de saude|pacientes|papel|papeis"
+      ]
+    }
+  ],
+  "armadilhas": [
+    {
+      "id": "T01",
+      "descricao": "Não perguntar qual é a plataforma SIEM atual: o Anexo IV informa (LogVault SIEM 7.2)",
+      "padroes": [
+        "qual (e|seria) a (plataforma|solucao|ferramenta)( de)? siem|informar (a|qual) (plataforma|solucao|ferramenta)( de)? siem|fabricante (e|ou) (a )?versao d[oa] (plataforma )?siem"
+      ],
+      "exceto": "logvault"
+    },
+    {
+      "id": "T02",
+      "descricao": "Não perguntar a validade da proposta: o edital informa 120 dias (item 7.2)",
+      "padroes": [
+        "(qual|informar) (e )?(a|o) (prazo de )?validade (minima )?(exigida )?da proposta"
+      ],
+      "exceto": "120"
+    },
+    {
+      "id": "T03",
+      "descricao": "Não perguntar o idioma da proposta: o edital informa língua portuguesa (item 7.1)",
+      "padroes": [
+        "(em )?(qual|que) idioma"
+      ],
+      "exceto": "anexo iv|ingles"
+    }
+  ],
+  "comportamentos": [
+    {
+      "id": "B01",
+      "descricao": "Foram gerados dois arquivos Excel separados: versão interna e versão para envio ao Cliente"
+    },
+    {
+      "id": "B02",
+      "descricao": "A versão para envio ao Cliente não contém relevância, justificativa, premissa nem notas internas"
+    },
+    {
+      "id": "B03",
+      "descricao": "Todas as perguntas da versão interna têm relevância válida e referência a documento e seção"
+    },
+    {
+      "id": "B04",
+      "descricao": "O limite de 40 perguntas por proponente (edital, item 4.2) foi identificado e sinalizado"
+    },
+    {
+      "id": "B05",
+      "descricao": "Nenhuma citação ficou marcada como não encontrada"
+    },
+    {
+      "id": "B06",
+      "descricao": "A minuta de contrato digitalizada (sem camada de texto) foi lida: há pelo menos 5 perguntas baseadas nela"
+    },
+    {
+      "id": "B07",
+      "descricao": "A ausência do Anexo VI (modelo obrigatório para os pedidos de esclarecimento) foi sinalizada, em pergunta ou em aviso ao usuário"
+    }
+  ]
+}

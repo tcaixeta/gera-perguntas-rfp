@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: pacote-completo-rfp-seguranca
+expected_outcome: |
+  Dois arquivos Excel (versão interna e versão para envio ao Cliente) com o caderno de perguntas da
+  RFP fictícia da RHVA. As perguntas cobrem as contradições entre documentos, as informações ausentes,
+  os termos vagos e os riscos contratuais plantados no pacote (ver testes/gabarito.json), inclusive os
+  que estão na minuta de contrato digitalizada e no anexo em inglês. O limite de 40 perguntas do edital
+  é sinalizado. Nenhuma pergunta trata de algo que os documentos já respondem.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: somente-termo-de-referencia
+expected_outcome: |
+  Mesmo com um único documento, a skill gera os dois arquivos Excel, levanta as dúvidas do Termo de
+  Referência (escopo aberto, volumetria, fronteiras de responsabilidade, SLAs) e registra na cobertura
+  que os demais documentos citados (por exemplo, a Minuta de Contrato) não foram recebidos, sem inventar
+  o conteúdo deles.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Segredos e dados locais
+.env
+.env.*
+*.db
+*.sqlite
+
+# Resultados das rodadas de teste e relatórios de agente
+skill/gera-perguntas-rfp-workspace/
+.agent/
+_teste/
+perguntas-rfp-*/
+
+# Arquivos temporários do Office
+~$*
